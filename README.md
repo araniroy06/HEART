@@ -39,12 +39,12 @@ We find that text-encoder representations lie on a hypersphere, where concepts a
 HEART needs **no fine-tuning, no inversion and no optimization**, and works across **SD1.5, SDXL, SD3-medium and FLUX.1-schnell**.
 
 <p align="center">
-  <img src="assets/figures/method_heart_s.png" width="90%">
+  <img src="assets/figures/subject_control_paper.png" width="90%">
 </p>
 <p align="center"><em><b>HEART-S.</b> Estimate Kent anchors for the source and target concepts, split the subject token into a concept-aligned part and a residual, and move only the concept-aligned part geodesically to the target anchor.</em></p>
 
 <p align="center">
-  <img src="assets/figures/method_heart_a.png" width="90%">
+  <img src="assets/figures/Attribute_control.jpg" width="90%">
 </p>
 <p align="center"><em><b>HEART-A.</b> Estimate anchors for the two attribute states inside the concept's Kent distribution, project their difference onto the tangent space to get the edit direction, and move the token geodesically along it.</em></p>
 
