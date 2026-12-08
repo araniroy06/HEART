@@ -63,10 +63,7 @@ HEART needs **no fine-tuning, no inversion and no optimization**, and works acro
 </p>
 
 <details>
-<summary><b>Figures from the paper</b></summary>
-
-<p align="center"><img src="assets/figures/paper_subject.png" width="90%"></p>
-<p align="center"><img src="assets/figures/paper_attribute.png" width="90%"></p>
+<summary><b>More figures from the paper</b></summary>
 <p align="center"><img src="assets/figures/paper_cross_arch_subject.png" width="90%"></p>
 <p align="center"><img src="assets/figures/paper_cross_arch_attribute.png" width="90%"></p>
 
