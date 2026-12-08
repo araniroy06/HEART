@@ -4,7 +4,7 @@
 
 **NeurIPS 2026**
 
-[Arani Roy](https://araniroy06.github.io) · [Shristi Das Biswas]_(https://shristidasbiswas.github.io/)· [Kaushik Roy](https://engineering.purdue.edu/NRL)
+[Arani Roy](https://araniroy06.github.io) · [Shristi Das Biswas](https://shristidasbiswas.github.io/)· [Kaushik Roy](https://engineering.purdue.edu/NRL)
 
 Purdue University &nbsp;
 
