@@ -4,16 +4,17 @@
 
 **NeurIPS 2026**
 
-[Arani Roy](https://araniroy06.github.io) · [Shristi Das Biswas](https://shristidasbiswas.github.io/)· [Kaushik Roy](https://engineering.purdue.edu/NRL)
+[Arani Roy](https://araniroy06.github.io)<sup>*</sup> · [Shristi Das Biswas](https://shristidasbiswas.github.io/)<sup>*</sup> · [Kaushik Roy](https://engineering.purdue.edu/NRL)
 
-Purdue University
+Purdue University &nbsp;·&nbsp; <sup>*</sup>Equal contribution
 
-[![Project Page](https://img.shields.io/badge/-Project%20Page-b31b1b.svg)](https://araniroy06.github.io/HEART_project_page/)
+[![Project Page](https://img.shields.io/badge/Project-Page-1f6feb.svg?logo=githubpages&logoColor=white)](https://araniroy06.github.io/HEART_project_page/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.07973-b31b1b.svg)](https://arxiv.org/abs/2605.07973)
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b44ce.svg)](https://neurips.cc/virtual/2026/poster/156063)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 ![Python 3.8](https://img.shields.io/badge/python-3.8-3776ab.svg)
 ![PyTorch 2.4](https://img.shields.io/badge/PyTorch-2.4-ee4c2c.svg)
+
 </div>
 
 <p align="center">
