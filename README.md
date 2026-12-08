@@ -4,9 +4,9 @@
 
 **NeurIPS 2026**
 
-[Arani Roy](https://araniroy06.github.io)<sup>\*</sup> · Shristi Das Biswas<sup>\*</sup> · [Kaushik Roy](https://engineering.purdue.edu/NRL)
+[Arani Roy](https://araniroy06.github.io) · Shristi Das Biswas · [Kaushik Roy](https://engineering.purdue.edu/NRL)
 
-Purdue University &nbsp;·&nbsp; <sup>\*</sup>Equal contribution
+Purdue University &nbsp;·&nbsp
 
 [![arXiv](https://img.shields.io/badge/arXiv-2605.07973-b31b1b.svg)](https://arxiv.org/abs/2605.07973)
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b44ce.svg)](https://neurips.cc/virtual/2026/poster/156063)
