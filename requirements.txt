@@ -1,0 +1,17 @@
+# Tested with Python 3.8.20 and CUDA 12.1.
+# Install torch for your CUDA version first, e.g.
+#   pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+
+torch==2.4.1
+diffusers==0.30.3
+transformers==4.44.1
+tokenizers==0.19.1
+huggingface-hub==0.24.6
+accelerate==1.0.1
+safetensors==0.4.4
+sentencepiece==0.2.0
+protobuf==3.20.3
+numpy==1.24.3
+Pillow==10.4.0
+matplotlib==3.7.2
+jupyter==1.0.0
