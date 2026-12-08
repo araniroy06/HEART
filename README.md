@@ -50,7 +50,7 @@ HEART needs **no fine-tuning, no inversion and no optimization**, and works acro
 
 ## Results
 
-**Subject control** (generated with this repository's notebooks)
+**Subject control**
 
 <p align="center">
   <img src="assets/figures/subject_control_paper.png" width="95%">
